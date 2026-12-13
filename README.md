@@ -1,8 +1,8 @@
 # 🏮 Lantern of the Bamboo Maze
 
-![make.fun bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)
-![rank](https://make.fun/badge/best-maze-game-20261212-1200/arrafi97/makefun-maze-game/rank.svg)
-![reward](https://make.fun/badge/best-maze-game-20261212-1200/arrafi97/makefun-maze-game/reward.svg)
+[![make.fun bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/arrafi97/makefun-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/arrafi97/makefun-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 Entry for the make.fun bounty **Make the best maze game**:
 https://make.fun/bounty/best-maze-game-20261212-1200
